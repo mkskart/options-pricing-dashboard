@@ -1,0 +1,7 @@
+# Pinned to versions resolved on Python 3.14 (Windows).
+numpy==2.4.3
+scipy==1.17.1
+pandas==3.0.1
+yfinance==1.4.1
+matplotlib==3.10.9
+plotly==6.7.0
